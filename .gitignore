@@ -1,0 +1,89 @@
+# Dependencies
+node_modules/
+
+# Build / dist
+dist/
+build/
+out/
+.next/
+.nuxt/
+.output/
+*.tsbuildinfo
+
+# NX (cache and workspace data – do not commit)
+.nx/
+
+# Environment and secrets (do not commit)
+.env
+.env.local
+.env.*.local
+.env.development.local
+.env.test.local
+.env.production.local
+!.env.example
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Runtime / temp
+tmp/
+temp/
+*.tmp
+*.temp
+.cache/
+
+# Uploads and user-generated content (backend)
+uploads/
+upload/
+**/uploads/
+**/upload/
+
+# Testing
+coverage/
+.nyc_output/
+*.lcov
+
+# IDE / Editor
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.project
+.classpath
+.settings/
+
+# OS
+.DS_Store
+Thumbs.db
+ehthumbs.db
+
+# Package manager
+.npm
+.yarn
+.pnpm-store/
+*.local
+
+# Vite
+*.local
+
+# NestJS / Node
+*.js.map
+
+# Optional: keep lockfiles (uncomment to ignore if you use a single lockfile strategy)
+# package-lock.json
+# yarn.lock
+# pnpm-lock.yaml
+
+# Generated config noise
+*.local.*
+.env.backup
+
+# Debug
+.debug/
